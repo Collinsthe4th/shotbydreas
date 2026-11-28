@@ -15,9 +15,8 @@ export const EVENT_TYPES = [
 ];
 
 export const SERVICES = [
-  'Videography',
-  'Photography',
-  'Photo + Video',
+  'iPhone videography',
+  'iPhone photography',
+  'iPhone photo + video',
   'Short-form content (reels)',
-  'Drone coverage',
 ];
