@@ -761,8 +761,9 @@ body.menu-open {
     gap: 0.6rem;
   }
 }
-@media (max-width: 420px) {
-  .bookings-link {
+/* Phones and tablets: Bookings lives in the menu, not in the bar */
+@media (max-width: 900px) {
+  .site-header .bookings-link {
     display: none;
   }
 }
